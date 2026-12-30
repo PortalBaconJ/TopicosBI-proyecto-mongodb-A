@@ -10,7 +10,7 @@ pipeline {
 
         stage('Install') {
             steps {
-                bat 'python -m venv myenv'
+                bat 'py -3 -m venv myenv'
                 bat 'myenv\\Scripts\\python.exe -m pip install -r requirements.txt'
             }
         }
