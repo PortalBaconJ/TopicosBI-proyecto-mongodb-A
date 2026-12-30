@@ -1,5 +1,5 @@
 # notebook/inserts.ipynb
-from connect import db
+from connect import db, db_atlas
 
 libros = db.libros
 
@@ -13,6 +13,7 @@ libro = {
 
 # Insert one
 res = libros.insert_one(libro)
+db_atlas.libros.insert_one(libro)
 print('InsertOne id:', res.inserted_id)
 
 # Insert many
@@ -21,6 +22,7 @@ docs = [
     {'titulo': 'La ciudad y los perros', 'autor': 'Mario Vargas Llosa', 'anio': 1963, 'categorias': ['novela'], 'stock': 3},
 ]
 res_many = libros.insert_many(docs)
+db_atlas.libros.insert_many(docs)
 print('InsertMany ids:', res_many.inserted_ids)
 
 # Insertar 20 libros adicionales
@@ -172,4 +174,5 @@ libros_nuevos = [
 ]
 # Insertar en la colección
 resultado = libros.insert_many(libros_nuevos)
+db_atlas.libros.insert_many(libros_nuevos)
 print(f"✅ Insertados {len(resultado.inserted_ids)} libros nuevos.")

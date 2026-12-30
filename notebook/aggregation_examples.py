@@ -1,6 +1,7 @@
 # Ejemplos con el pipeline de agregación
-from connect import db
+from connect import db, db_atlas
 libros = db.libros
+libros_atlas = db_atlas.libros
 
 # 1) Agrupar por autor y contar libros
 pipeline = [
@@ -8,6 +9,8 @@ pipeline = [
     {'$sort': {'count': -1}}
 ]
 for doc in libros.aggregate(pipeline):
+    print(doc)
+for doc in libros_atlas.aggregate(pipeline):
     print(doc)
 
 # 2) Unwind (desanidar arrays) y agrupar por categoría
@@ -17,6 +20,8 @@ pipeline = [
     {'$sort': {'count': -1}}
 ]
 for doc in libros.aggregate(pipeline):
+    print(doc)
+for doc in libros_atlas.aggregate(pipeline):
     print(doc)
 
 # 3) $lookup para join con coleccion 'editores'
@@ -31,4 +36,6 @@ pipeline = [
     {'$project': {'titulo':1, 'editor_info.nombre':1}}
 ]
 for doc in libros.aggregate(pipeline):
+    print(doc)
+for doc in libros_atlas.aggregate(pipeline):
     print(doc)
