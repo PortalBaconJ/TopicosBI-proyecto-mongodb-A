@@ -191,6 +191,18 @@ python notebook/inserts.py
 
 Los demás ejemplos se pueden ejecutar desde sus respectivos archivos dentro de `notebook/`. El tutorial interactivo se abre desde Jupyter Notebook o JupyterLab.
 
+### 7. Cargar datos de ejemplo (opcional)
+
+El archivo `data/sample_data.json` incluye documentos de ejemplo para las colecciones `libros` y `editores` (con las claves `libros` y `editores`). Puedes cargarlos con un script Python usando `insert_many()`.
+
+Ejemplo con Python (MongoDB local):
+
+```bash
+python -c "import json; from pymongo import MongoClient; d=json.load(open('data/sample_data.json', encoding='utf-8')); db=MongoClient('mongodb://localhost:27017')['biblioteca27']; db.libros.insert_many(d['libros']); db.editores.insert_many(d['editores']); print('Datos cargados')"
+```
+
+También puedes importar cada colección por separado con `mongoimport` si preparas un archivo JSON por colección (arreglo de documentos).
+
 ## 📌 Consideraciones
 
 - Es necesario tener MongoDB Community Server instalado y en ejecución para utilizar la conexión local.

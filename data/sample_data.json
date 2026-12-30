@@ -1,0 +1,329 @@
+{
+  "libros": [
+    {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967,
+      "categorias": [
+        "novela",
+        "realismo mágico"
+      ],
+      "stock": 4,
+      "disponible": true,
+      "editorial": {
+        "nombre": "Sudamericana",
+        "pais": "Argentina"
+      }
+    },
+    {
+      "titulo": "Don Quijote",
+      "autor": "Miguel de Cervantes",
+      "anio": 1605,
+      "categorias": [
+        "clásico"
+      ],
+      "stock": 2,
+      "disponible": true,
+      "editorial": {
+        "nombre": "Francisco de Robles",
+        "pais": "España"
+      }
+    },
+    {
+      "titulo": "La ciudad y los perros",
+      "autor": "Mario Vargas Llosa",
+      "anio": 1963,
+      "categorias": [
+        "novela"
+      ],
+      "stock": 3,
+      "disponible": true,
+      "editorial": {
+        "nombre": "Seix Barral",
+        "pais": "España"
+      }
+    },
+    {
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "anio": 1949,
+      "categorias": [
+        "distopía",
+        "ciencia ficción",
+        "política"
+      ],
+      "stock": 5,
+      "disponible": true,
+      "prestado": false,
+      "editor_id": 1,
+      "editorial": {
+        "nombre": "Secker & Warburg",
+        "pais": "Reino Unido"
+      }
+    },
+    {
+      "titulo": "Fahrenheit 451",
+      "autor": "Ray Bradbury",
+      "anio": 1953,
+      "categorias": [
+        "ciencia ficción",
+        "distopía"
+      ],
+      "stock": 3,
+      "disponible": true,
+      "prestado": false,
+      "editor_id": 2,
+      "editorial": {
+        "nombre": "Ballantine Books",
+        "pais": "EE.UU."
+      }
+    },
+    {
+      "titulo": "El nombre del viento",
+      "autor": "Patrick Rothfuss",
+      "anio": 2007,
+      "categorias": [
+        "fantasía",
+        "aventura"
+      ],
+      "stock": 2,
+      "disponible": true,
+      "prestado": true,
+      "editor_id": 3
+    },
+    {
+      "titulo": "Dune",
+      "autor": "Frank Herbert",
+      "anio": 1965,
+      "categorias": [
+        "ciencia ficción",
+        "política",
+        "religión"
+      ],
+      "stock": 4,
+      "disponible": true,
+      "prestado": false,
+      "editor_id": 4,
+      "editorial": {
+        "nombre": "Chilton Books",
+        "pais": "EE.UU."
+      }
+    },
+    {
+      "titulo": "Orgullo y prejuicio",
+      "autor": "Jane Austen",
+      "anio": 1813,
+      "categorias": [
+        "romance",
+        "clásico"
+      ],
+      "stock": 6,
+      "disponible": true,
+      "prestado": false
+    },
+    {
+      "titulo": "El resplandor",
+      "autor": "Stephen King",
+      "anio": 1977,
+      "categorias": [
+        "terror",
+        "suspense"
+      ],
+      "stock": 2,
+      "disponible": true,
+      "prestado": true
+    },
+    {
+      "titulo": "Neuromante",
+      "autor": "William Gibson",
+      "anio": 1984,
+      "categorias": [
+        "ciencia ficción",
+        "ciberpunk"
+      ],
+      "stock": 3,
+      "disponible": true,
+      "prestado": false
+    },
+    {
+      "titulo": "Crónicas marcianas",
+      "autor": "Ray Bradbury",
+      "anio": 1950,
+      "categorias": [
+        "ciencia ficción",
+        "cuentos"
+      ],
+      "stock": 4,
+      "disponible": true,
+      "prestado": true
+    },
+    {
+      "titulo": "El código Da Vinci",
+      "autor": "Dan Brown",
+      "anio": 2003,
+      "categorias": [
+        "misterio",
+        "thriller"
+      ],
+      "stock": 5,
+      "disponible": true,
+      "prestado": true
+    },
+    {
+      "titulo": "Matar un ruiseñor",
+      "autor": "Harper Lee",
+      "anio": 1960,
+      "categorias": [
+        "drama",
+        "clásico"
+      ],
+      "stock": 3,
+      "disponible": true,
+      "prestado": false
+    },
+    {
+      "titulo": "La ladrona de libros",
+      "autor": "Markus Zusak",
+      "anio": 2005,
+      "categorias": [
+        "histórica",
+        "drama"
+      ],
+      "stock": 2,
+      "disponible": true,
+      "prestado": true
+    },
+    {
+      "titulo": "Fundación",
+      "autor": "Isaac Asimov",
+      "anio": 1951,
+      "categorias": [
+        "ciencia ficción",
+        "space opera"
+      ],
+      "stock": 4,
+      "disponible": true,
+      "prestado": false
+    },
+    {
+      "titulo": "El hobbit",
+      "autor": "J.R.R. Tolkien",
+      "anio": 1937,
+      "categorias": [
+        "fantasía",
+        "aventura"
+      ],
+      "stock": 5,
+      "disponible": true,
+      "prestado": true
+    },
+    {
+      "titulo": "Rebelión en la granja",
+      "autor": "George Orwell",
+      "anio": 1945,
+      "categorias": [
+        "sátira",
+        "política",
+        "clásico"
+      ],
+      "stock": 6,
+      "disponible": true,
+      "prestado": false
+    },
+    {
+      "titulo": "El perfume",
+      "autor": "Patrick Süskind",
+      "anio": 1985,
+      "categorias": [
+        "histórica",
+        "drama",
+        "misterio"
+      ],
+      "stock": 2,
+      "disponible": true,
+      "prestado": true
+    },
+    {
+      "titulo": "Sapiens: De animales a dioses",
+      "autor": "Yuval Noah Harari",
+      "anio": 2011,
+      "categorias": [
+        "ensayo",
+        "historia",
+        "no ficción"
+      ],
+      "stock": 3,
+      "disponible": true,
+      "prestado": false
+    },
+    {
+      "titulo": "El alquimista",
+      "autor": "Paulo Coelho",
+      "anio": 1988,
+      "categorias": [
+        "filosófica",
+        "aventura"
+      ],
+      "stock": 4,
+      "disponible": true,
+      "prestado": true
+    },
+    {
+      "titulo": "Blade Runner (¿Sueñan los androides con ovejas eléctricas?)",
+      "autor": "Philip K. Dick",
+      "anio": 1968,
+      "categorias": [
+        "ciencia ficción",
+        "filosófica"
+      ],
+      "stock": 2,
+      "disponible": true,
+      "prestado": false
+    },
+    {
+      "titulo": "Cumbres borrascosas",
+      "autor": "Emily Brontë",
+      "anio": 1847,
+      "categorias": [
+        "romance",
+        "gótico",
+        "clásico"
+      ],
+      "stock": 3,
+      "disponible": true,
+      "prestado": true
+    }
+  ],
+  "editores": [
+    {
+      "_id": 1,
+      "nombre": "Secker & Warburg",
+      "pais": "Reino Unido"
+    },
+    {
+      "_id": 2,
+      "nombre": "Ballantine Books",
+      "pais": "EE.UU."
+    },
+    {
+      "_id": 3,
+      "nombre": "DAW Books",
+      "pais": "EE.UU."
+    },
+    {
+      "_id": 4,
+      "nombre": "Chilton Books",
+      "pais": "EE.UU."
+    },
+    {
+      "_id": 5,
+      "nombre": "Sudamericana",
+      "pais": "Argentina"
+    },
+    {
+      "_id": 6,
+      "nombre": "Seix Barral",
+      "pais": "España"
+    }
+  ]
+}
